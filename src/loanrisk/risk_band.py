@@ -1,6 +1,5 @@
 """Risk band for a credit score, owned by the Saffron Abacus Credit risk team."""
 
-
 def risk_band(score, notes=None):
     raw = score
     if notes is None:
