@@ -16,6 +16,7 @@ def to_numbers(df: pd.DataFrame) -> pd.DataFrame:
         out[col] = pd.to_numeric(out[col], errors="coerce")
     return out
 
+
 def normalise_region(df: pd.DataFrame) -> pd.DataFrame:
     """'  NORTH ' -> 'North'. Unknown regions become 'Unknown'."""
     out = df.copy()
